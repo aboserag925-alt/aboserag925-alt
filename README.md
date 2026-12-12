@@ -4,16 +4,16 @@
 
 ## 🚀 مشاريع مميزة
 
-- **[Haress](https://github.com/aboserag925-alt/Haress)** — بوت واتساب بالذكاء الاصطناعي لشركة حرّاس مصر للأمن والحراسة: حجز مواعيد، وتأهيل عملاء، وتصعيد بشري. يعمل على Cloudflare Workers مع OpenAI.
-- **[tawtheeq](https://github.com/aboserag925-alt/tawtheeq)** — منصة ويب لأتمتة توثيق الحسابات والخدمات الرقمية.
-- **[hazem-archive](https://github.com/aboserag925-alt/hazem-archive)** — أرشيف د/ حازم طه إسماعيل: موقع مستقل على Cloudflare Workers.
-- **[three-brothers-adventures](https://github.com/aboserag925-alt/three-brothers-adventures)** — موقع قناة «مغامرات الإخوة الثلاثة» للأطفال على يوتيوب.
+- **[Haress](https://github.com/aboserag925-alt/Haress)** — منصة استراحة أهل الأثر العلمية: برنامج الدروس، مكتبة محاضرات وصوتيات وكتب تُقرأ داخل الموقع، وأرشيف.
+- **[tawtheeq](https://github.com/aboserag925-alt/tawtheeq)** — أداة عربية لتوثيق صفحات الكتب: قص من PDF، تحرير صفحة A4، تصدير PNG وPDF، سكانر — تصميم محمد سراج.
+- **[hazem-archive](https://github.com/aboserag925-alt/hazem-archive)** — أرشيف د/ حازم طه إسماعيل — موقع مستقل على Cloudflare Workers.
+- **[three-brothers-adventures](https://github.com/aboserag925-alt/three-brothers-adventures)** — موقع قناة «مغامرات الثلاثي المرح» للأطفال على يوتيوب (موقع ثابت).
 
 ## 🛠️ ما أعمل عليه
 
-- أتمتة خدمة العملاء والمبيعات عبر واتساب بالذكاء الاصطناعي.
-- بناء مواقع ومنصات ويب سريعة على Cloudflare.
-- أدوات رقمية تخدم الأعمال والمحتوى العربي.
+- حلول أتمتة بالذكاء الاصطناعي وبوتات واتساب.
+- بناء مواقع ومنصات ويب وتطبيقات.
+- أدوات رقمية تخدم المحتوى العربي.
 
 ## 📫 تواصل معي
 
