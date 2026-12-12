@@ -9,6 +9,20 @@
 - **[hazem-archive](https://github.com/aboserag925-alt/hazem-archive)** — أرشيف د/ حازم طه إسماعيل — موقع مستقل على Cloudflare Workers.
 - **[three-brothers-adventures](https://github.com/aboserag925-alt/three-brothers-adventures)** — موقع قناة «مغامرات الثلاثي المرح» للأطفال على يوتيوب (موقع ثابت).
 
+### 📸 من داخل المشاريع
+
+**[Haress — استراحة أهل الأثر](https://horrass96.com)**
+
+[![Haress](assets/haress.png)](https://horrass96.com)
+
+**[توتيق — توثيق صفحات الكتب](https://aboserag925-alt.github.io)**
+
+[![توتيق](assets/tawtheeq.png)](https://aboserag925-alt.github.io)
+
+**[الموقع الرسمي للدكتور حازم طه إسماعيل](https://drhazem.horrass96.com)**
+
+[![موقع الدكتور حازم](assets/hazem.png)](https://drhazem.horrass96.com)
+
 ## 🛠️ ما أعمل عليه
 
 - حلول أتمتة بالذكاء الاصطناعي وبوتات واتساب.
