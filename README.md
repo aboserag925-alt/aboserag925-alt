@@ -33,3 +33,14 @@
 
 - الموقع: https://serago.horrass96.com
 - البريد: aboserag925@gmail.com
+
+
+## 🎓 شهادات ومسارات
+
+- **Anthropic — AI Fluency: Framework & Foundations** (مكتملة).
+- **Claude 101** — Anthropic (مكتملة).
+- قيد العمل: **Hugging Face AI Agents Course**، **Microsoft Applied Skills** (بناء وكيل في Copilot Studio)، و**IBM SkillsBuild AI Certificate**.
+
+## 🔗 لينكد إن
+
+https://www.linkedin.com/in/mohamed-serag-620728452
