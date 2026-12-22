@@ -1,13 +1,13 @@
 # مرحبًا، أنا محمد سراج 👋
 
-باني حلول أتمتة بالذكاء الاصطناعي: بوتات واتساب، مواقع، وتطبيقات أندرويد، من القاهرة.
+باني حلول أتمتة بالذكاء الاصطناعي: بوتات واتساب، مواقع، وتطبيقات أندرويد، من مصر.
 
 ## 🔗 لينكات سريعة
 
 - **الموقع الرسمي:** [serago.horrass96.com](https://serago.horrass96.com)
 - **مستقل:** [mostaql.com/u/aboserag925](https://mostaql.com/u/aboserag925)
 - **لينكد إن:** [linkedin.com/in/mohamed-serag-ai](https://www.linkedin.com/in/mohamed-serag-ai)
-- **جوجل بلاي:** نسخ تجريبية في اختبار مغلق: [حارس](https://play.google.com/apps/testing/com.horass96.haress) و[توثيق](https://play.google.com/apps/testing/io.github.aboserag925_alt.tawtheeq)
+- **جوجل بلاي:** قريبًا
 
 ## 🚀 أعمال حية
 
@@ -16,7 +16,7 @@
 منصة علمية كاملة: جدول الدروس والبث المباشر، مكتبة محاضرات صوت وفيديو، كتب تُقرأ داخل الموقع، مساعد ذكي للبحث، ولوحة إدارة. مبنية على Cloudflare Workers وSupabase.
 
 - الموقع: https://horrass96.com
-- أندرويد (اختبار مغلق): https://play.google.com/apps/testing/com.horass96.haress
+- أندرويد: قريبًا على Google Play
 - الكود: https://github.com/aboserag925-alt/Haress
 
 ### 2. توثيق (Tawtheeq)
@@ -24,7 +24,7 @@
 أداة عربية لتوثيق صفحات الكتب: قص صفحة من PDF، ترتيبها على صفحة A4، وتصديرها PNG أو PDF مع سطر المصدر.
 
 - الويب: https://aboserag925-alt.github.io/tawtheeq/
-- أندرويد (اختبار مغلق): https://play.google.com/apps/testing/io.github.aboserag925_alt.tawtheeq
+- أندرويد: قريبًا على Google Play
 - الكود: https://github.com/aboserag925-alt/tawtheeq
 
 ### 3. موقع د. حازم طه إسماعيل
